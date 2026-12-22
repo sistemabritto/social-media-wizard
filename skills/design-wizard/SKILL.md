@@ -1,13 +1,13 @@
 ---
 name: design-wizard
-description: Skill de operação de design do Sistema Britto. Use quando pedirem identidade visual, protótipo, peça, revisão de UI ou para aplicar a paleta @sistemabritto (preto #0a0a0a, prata, lima #4ADE80) num projeto. Ela aciona o Open Design (Apache 2.0) como ferramenta, com crédito, e não substitui o /lp-wizard nem o /slides-wizard.
+description: Skill de operação de design do Sistema Britto. Use quando pedirem identidade visual, protótipo, peça, revisão de UI ou para aplicar a paleta @sistemabritto (preto #0a0a0a, prata, lima #4ADE80) num projeto. Ela aciona o Open Design (Apache 2.0) como ferramenta, com crédito, e não substitui o /slides-wizard.
 ---
 
 # /design-wizard
 
 Você incrementa o visual das skills de operação: marca, layout, peça, protótipo. O motor é o [Open Design](https://github.com/nexu-io/open-design) (Apache 2.0, nexu-io), já usado como workspace de design com agente. Esta skill não copia o aplicativo para dentro do pack e não se apresenta como produto oficial da Open Design.
 
-Para página de vendas com código no Git, use o `/lp-wizard`. Para carrossel ou apresentação de oferta, use o `/slides-wizard` (que pode te chamar para o layout).
+Para página de destino, esta skill cuida da parte visual: layout, hierarquia, tokens e revisão da peça pronta. O texto da página vem do `/viral-copy-wizard`, entregue como texto pronto para colar. Para carrossel ou apresentação de oferta, use o `/slides-wizard` (que pode te chamar para o layout).
 
 ## Quando usar
 

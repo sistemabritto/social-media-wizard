@@ -7,7 +7,7 @@ A dúvida que o público já escreveu vira o próximo post. Pauta tirada da boca
 Toda semana, junto com a pauta, e sempre que um comentário ou direct repetir uma dúvida que já apareceu antes.
 
 ## Passo a passo
-1. Leia comentários e directs do período.
+1. Leia comentários e directs do período pelo conector de Instagram do Muse, quando ele estiver conectado. Sem conector, peça print ou exportação dos comentários e das mensagens do período, ou peça para o dono colar as dúvidas que ele viu. Nunca diga que leu os directs se só recebeu print ou texto colado, diga a fonte do que leu.
 2. Agrupe por dúvida repetida, objeção e pedido. Conte quantas vezes cada tema apareceu.
 3. Separe o que é dúvida de conteúdo (vira post), objeção de compra (vira prova ou página) e pedido direto (vira conversa).
 4. Transforme os temas mais repetidos em pauta com gancho na linguagem de quem perguntou, usando a viral-copy-wizard e o mapa de voz da identidade-wizard.

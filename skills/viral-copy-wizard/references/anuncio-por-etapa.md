@@ -129,8 +129,8 @@ Plano de publicação (leitura da skill): em vez de todas as combinações, part
 
 - Qual métrica do Reel decide o vencedor, e com qual volume, o autor ainda não definiu. Peça à pessoa o critério que ela usa e registre. Não invente faixa.
 - Reel de teste é publicação orgânica, mas segue as mesmas regras de promessa e de plataforma do anúncio (seção 8), porque o vencedor vira anúncio sem reescrita.
-- Publicar os Reels de teste em lote, com a grade e o ok do dono, é feito pelo conector de Instagram do Muse. Registre a etapa e o código de cada combinação (G1+M1+C1).
-- O que vence segue para o teste pago, que é assunto do `/meta-ads-traffic-manager` quando a pessoa usa essa skill.
+- Publicar os Reels de teste em lote, com a grade e o ok do dono, é feito pelo conector de Instagram do Muse quando ele estiver conectado. Sem conector, entregue os vídeos, as capas, as legendas e a grade com os horários sugeridos para a pessoa publicar, e não diga que agendou. Registre a etapa e o código de cada combinação (G1+M1+C1).
+- O que vence pode seguir para o teste pago, por decisão da pessoa. Entregue as peças vencedoras e a leitura do resultado para sustentar essa decisão, sem prometer desempenho do anúncio.
 
 ### Teste A/B
 
@@ -138,7 +138,7 @@ O caminho mais limpo é manter a estrutura e trocar só uma peça, em geral o ga
 
 ### VSL curto
 
-VSL curto é o vídeo de vendas de poucos minutos, com a oferta sendo apresentada de ponta a ponta. A escrita segue o mesmo método: Big Idea, headline, gancho, uma estrutura de duração maior (PIBOF, OMDEPCRT, OPCSOA ou ODSOU, conforme o caso, pela tabela de `references/estruturas-de-roteiro.md`) e CTA. O convite vira o botão abaixo do vídeo, com a mesma frase que o roteiro acabou de dizer. Estruturas que pedem prova (PIBOF, OMDEPCRT) só entram com prova real. Se a pessoa já tem a página e os takes gravados e quer o vídeo cortado, a `/vsl-wizard` faz o plano e o corte a partir do roteiro.
+VSL curto é o vídeo de vendas de poucos minutos, com a oferta sendo apresentada de ponta a ponta. A escrita segue o mesmo método: Big Idea, headline, gancho, uma estrutura de duração maior (PIBOF, OMDEPCRT, OPCSOA ou ODSOU, conforme o caso, pela tabela de `references/estruturas-de-roteiro.md`) e CTA. O convite vira o botão abaixo do vídeo, com a mesma frase que o roteiro acabou de dizer. Estruturas que pedem prova (PIBOF, OMDEPCRT) só entram com prova real. Se a pessoa já tem a página e os takes gravados e quer o vídeo cortado, entregue junto com o roteiro o plano de corte: ordem dos blocos, fala de cada trecho, texto na tela e onde entra o convite para o botão. A pessoa monta no editor dela seguindo o plano, ou aprova e você monta com as ferramentas de vídeo disponíveis.
 
 ## 8. Promessa e política de anúncio
 
@@ -159,7 +159,7 @@ Meta e outras plataformas:
 - Palavra que a plataforma já reprovou para esta conta não volta, nem disfarçada. Registre nas notas.
 - A palavra forte da pergunta 4 do checklist precisa passar pela política da plataforma. Verbo forte pode. Afirmação sobre característica pessoal e promessa de resultado não podem.
 - A oferta completa quase sempre é spoiler. A frase que descreve o produto inteiro reprova na pergunta 1 e costuma ser uma boa primeira tacada, e o lugar certo dela é o CTA.
-- A headline do anúncio e a da página de destino precisam conversar, porque quem clica espera encontrar na página a continuação da frase que o fez parar. Se a pessoa também usa o `/lp-wizard`, entregue a sugestão de headline da página para ela levar. Sem a skill, entregue a sugestão como texto.
+- A headline do anúncio e a da página de destino precisam conversar, porque quem clica espera encontrar na página a continuação da frase que o fez parar. Entregue junto a sugestão de headline da página de destino, como texto pronto para colar, em duas ou três opções que continuam a frase do anúncio. A pessoa cola na página dela.
 - Regras de plataforma mudam. O que depende delas vale como orientação, e a conferência na política oficial de anúncios da Meta é da pessoa antes de subir.
 
 Oferta para maiores de 18:

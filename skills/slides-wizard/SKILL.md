@@ -47,7 +47,7 @@ Esta skill não se mistura com o `/design-wizard`: aquela incrementa design de o
 
 ## Aceite
 
-Um carrossel de 8–10 cards (ou um deck curto) a partir de um roteiro de exemplo, com crédito ao Open Design e, se o renderer opcional for usado, ao open-slide / Yiwei Ho.
+Um carrossel de 8 a 10 cards (ou um deck curto) a partir de um roteiro de exemplo, com crédito ao Open Design e, se o renderer opcional for usado, ao open-slide / Yiwei Ho.
 
 ## Créditos
 

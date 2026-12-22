@@ -16,6 +16,31 @@ Duas frentes, nesta ordem: primeiro o mapa de voz, que melhora tudo que já exis
 
 **Nada publica, envia ou apaga sem o sim do dono.** Clone, avatar e voz clonada só da própria pessoa, com consentimento dela, registrado. Nunca capture rosto ou voz de terceiro para imitar sem autorização expressa dessa pessoa.
 
+## Passo zero: peça o vídeo-base logo de cara
+
+Antes de qualquer caça a material antigo, peça à pessoa **um vídeo dela falando pra câmera, de 1 a 2 minutos**, e explique que ele serve de base dupla: rosto para avatar e voz para clonagem. Instrução exata para passar:
+
+- Vertical, câmera parada na altura dos olhos, luz de frente, fundo simples.
+- Começa parado olhando pra câmera por 2 segundos, termina do mesmo jeito.
+- No meio, fala natural como fala com cliente: frase curta, frase longa, pergunta, número por extenso, nome da empresa e do produto. Gesticula como gesticula, vira um pouco a cabeça para cada lado.
+- Lugar silencioso, sem música, sem outra voz, sem fone grande cobrindo a orelha.
+- Roupa de trabalho, sem filtro de beleza, sem óculos de sol, sem boné cobrindo a testa.
+
+Com esse vídeo você extrai frames do rosto, o áudio limpo da voz e a transcrição pro mapa de voz. Um pedido só resolve as três frentes. Foto complementar e áudio avulso só se o vídeo vier curto ou com problema.
+
+### Lição aprendida: não cace amostra em vídeo antigo
+
+Tentar clonar voz a partir de Reels antigos já publicados falha, e custa horas de tentativa. Modos de falha reais, todos observados:
+
+- **Voz de performance com fone:** vídeo de anúncio com fone grande achata o timbre; o clone aprende a média de setups diferentes e a pessoa não reconhece a própria voz.
+- **Voz tratada/limpa:** vídeo que a pessoa já editou e limpou ensina o artefato, não a voz.
+- **Aceleração:** tutorial acelerado clona pressa e pitch errado.
+- **Ruído clonado junto:** chiado do ambiente entra no clone; limpar depois com denoise agressivo achata de novo.
+- **Emenda de setups:** juntar cortes de vídeos diferentes mistura microfone, sala e energia; o resultado não é ninguém.
+- **Compressão da plataforma:** áudio que passou pelo Instagram já perdeu o que o clone precisa.
+
+Se a pessoa insistir em aproveitar vídeo antigo, ouça com ela, aprove o timbre antes de clonar e trate como plano B. O caminho sério é o vídeo-base gravado pra isso.
+
 ## Frente 1: mapa de voz
 
 ### O que ler

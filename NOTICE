@@ -1,9 +1,16 @@
 Social Media Wizard
 Copyright (c) 2026 Felipe Britto / Sistema Britto
-Licenciado sob a licença MIT. Ver o arquivo LICENSE.
+
+Licenciado sob a licença de uso própria do Sistema Britto. Ver o arquivo
+LICENSE. Em resumo: uso pessoal e uso comercial no seu próprio negócio são
+permitidos, mantendo o crédito ao Sistema Britto onde o crédito for
+visível. Revender, sublicenciar ou redistribuir este pacote, no todo ou em
+parte substancial, como produto, curso, template pago ou pacote de skills,
+não é permitido. Em caso de dúvida, vale o texto do LICENSE.
 
 Créditos de ferramentas citadas pelas skills (nenhum código delas é
-vendorizado neste repositório):
+vendorizado neste repositório). Componentes e ferramentas de terceiros
+mantêm suas licenças originais:
 
 - Open Design (nexu-io), Apache License 2.0.
   https://github.com/nexu-io/open-design

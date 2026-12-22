@@ -25,7 +25,7 @@ Os gaps que esse pacote fecha, um por um:
 - **Sem pauta:** você acorda sem saber o que postar e posta o que lembra. A rotina de pauta entrega a semana decidida, com número antes de ideia nova.
 - **Sem gancho:** o post começa com "oi, gente" e ninguém para o dedo. Aqui tem banco de ganchos por mecanismo e protocolo de headline pra primeira linha segurar.
 - **Sem estrutura:** ideia boa morre no meio porque o texto não caminha. São 14 estruturas de linguagem pra escolher uma e ir até o CTA sem se perder.
-- **Sem a tua voz:** copy boa com voz errada não vende. O identidade-wizard monta teu mapa de voz a partir do que você já publicou e falou.
+- **Sem a tua voz:** copy boa com voz errada soa como robô. O identidade-wizard monta teu mapa de voz a partir do que você já publicou e falou.
 - **Sem visual consistente:** cada post com uma cara. Design e slides trabalham com a tua marca, não com template genérico.
 - **Sem teste:** você posta um Reel, torce e não aprende nada. O reels-mix transforma poucos blocos gravados em muitos testes e lê o resultado.
 - **Sem rotina:** social media não é um post, é toda semana. As sete rotinas fazem o Muse acordar trabalhando: pauta, métrica, seguidor novo, reciclagem do que venceu.
@@ -35,7 +35,7 @@ Os gaps que esse pacote fecha, um por um:
 
 ## As cinco skills
 
-### 1. viral-copy-wizard — o cérebro da copy
+### 1. viral-copy-wizard: o cérebro da copy
 
 Escreve roteiro de Reels, carrossel slide a slide, legenda, story e mensagem de WhatsApp, no orgânico e no anúncio. Uma estrutura só por peça, do gancho ao CTA, sem texto de funil.
 
@@ -58,9 +58,9 @@ Exemplo de comando:
 
 O que você recebe: headline testada, gancho pelo mecanismo certo, peça inteira na estrutura escolhida e CTA com recompensa exata. Sem promessa de resultado garantido, sem escassez falsa, sem número inventado.
 
-### 2. identidade-wizard — tua cara, tua voz, teu jeito de falar
+### 2. identidade-wizard: tua cara, tua voz, teu jeito de falar
 
-A skill que faltava em todo pacote de social media. Copy boa com voz errada não vende, e vídeo com rosto genérico não gera confiança. Ela trabalha em duas frentes:
+A skill que faltava em todo pacote de social media. Copy boa com voz errada soa como robô, e vídeo com rosto genérico não gera confiança. Ela trabalha em duas frentes:
 
 **Frente um, mapa de voz.** O Muse lê tuas legendas, transcreve teus vídeos e observa como você responde direct e comentário. Daí monta o mapa: aberturas que você usa, palavras tuas, ritmo das frases, pontuação real, como você trata as pessoas e o que você nunca diria. Toda copy depois disso sai falando como você, não como robô. Se hoje teu Muse escreve com ponto final seco e texto de funil, é aqui que isso acaba.
 
@@ -72,7 +72,7 @@ Exemplo de comando:
 
 O que você recebe: mapa de voz documentado que alimenta todas as outras skills, e checklist de captura pronto pra executar em uma sessão só.
 
-### 3. slides-wizard — carrossel que segura até o último slide
+### 3. slides-wizard: carrossel slide a slide
 
 Transforma o roteiro do viral-copy em carrossel 4:5 ou 1:1 e apresentação 16:9. Um beat por slide, headline sem spoiler na capa, resumo no penúltimo e CTA limpo no último, do jeito que a pessoa entende sem esforço.
 
@@ -82,7 +82,7 @@ Exemplo de comando:
 
 O que você recebe: carrossel montado no ritmo de um anúncio bem escrito, pronto pra tua aprovação antes de agendar.
 
-### 4. reels-mix-wizard — grava pouco, testa muito
+### 4. reels-mix-wizard: grava pouco, testa muito
 
 Você grava blocos soltos no celular, de 9 a 12 ganchos, 2 a 3 miolos e 2 CTAs. A skill combina tudo em muitos Reels de teste, com exposição equilibrada pra comparação ser justa, headline escrita na tela, volume padronizado e capa. Depois lê o resultado e ranqueia o que funcionou, pra você repetir o vencedor em vez de adivinhar.
 
@@ -92,7 +92,7 @@ Exemplo de comando:
 
 O que você recebe: ficha de gravação, plano de combinações, grade pronta pra aprovar e leitura do resultado no fim do ciclo.
 
-### 5. design-wizard — visual com a tua marca
+### 5. design-wizard: visual com a tua marca
 
 Identidade visual, peça e revisão de layout trabalhando com os tokens da tua marca, cor, fonte e respiro consistentes em tudo que sai. Nada de cada post com uma cara e paleta inventada na hora.
 
@@ -111,7 +111,7 @@ Skill é saber fazer. Rotina é fazer toda semana. Cada uma traz destino, cadên
 | Rotina | Cadência | Destino |
 |---|---|---|
 | Pauta da semana | Toda segunda | Semana decidida antes de produzir, número antes de ideia nova |
-| Abordar seguidores novos | Lotes de 10, na cadência que você aprovar | Quem acabou de seguir recebe abordagem no teu estilo, um por um, sem link nem preço na primeira |
+| Abordar seguidores novos | Na cadência que você aprovar | Lista de quem acabou de seguir com rascunho de mensagem no teu estilo, um por um, para você revisar e enviar. Sem link na primeira |
 | Analisar métricas e testar | 24h após o post e toda segunda | O que repetir, o que matar e um teste por vez com critério definido antes |
 | Comentário vira pauta | Toda semana, com a pauta | Dúvida repetida em comentário e direct vira pauta ranqueada |
 | Reciclar vencedor | Na leitura de 24h e na pauta | Post que performou vira outro formato, sem repetir igual |
@@ -119,6 +119,8 @@ Skill é saber fazer. Rotina é fazer toda semana. Cada uma traz destino, cadên
 | Relatório semanal | Toda segunda | Resumo curto: o que saiu, o que respondeu, próximo teste |
 
 O impacto direto: você para de depender de lembrar, de ter ideia no banho e de julgar post por curtida. O Muse propõe, você aprova, ele executa e mede.
+
+Sem conexão direta com o Instagram, as rotinas seguem no plano B: o Muse pede print ou exportação dos números e dos comentários, entrega cada post pronto para publicar e nunca diz que consultou ou agendou o que não conseguiu fazer.
 
 ---
 
@@ -143,12 +145,12 @@ Esse pacote é um cargo de um time de sete agentes que trabalham juntos na empre
 - **Britto, o estrategista:** reparte o trabalho e cuida da expansão comercial.
 - **Copywriter:** textos e roteiros de venda além do feed.
 - **Editor de vídeo:** Reels e anúncios em vídeo em volume.
-- **Web designer de funil:** página que recebe o clique e vende.
+- **Web designer de funil:** página que recebe o clique do anúncio e do post.
 - **Gestor de tráfego:** anúncio com regra de corte, freio e turbo.
 - **Mr Tracker:** pixel, UTM e evento medindo de onde veio cada venda.
 - **Social Media:** este pacote, o que você acabou de instalar.
 
-Social media sozinho posta. O time inteiro vende: pauta vira anúncio, anúncio cai numa página rastreada, venda volta medida e o próximo post nasce do número. Isso é a agência de bolso completa.
+Cada cargo cuida de uma parte: o social media pauta e posta, o copywriter escreve, o editor monta os vídeos, o web designer cuida da página, o gestor de tráfego roda os anúncios e o Mr Tracker mede de onde veio cada resultado. Juntos, eles formam a agência de bolso completa.
 
 Quer conhecer os sete? Comenta **007** em qualquer post do [@sistemabritto](https://instagram.com/sistemabritto) no Instagram e eu te mando o acesso no direct.
 
@@ -166,7 +168,7 @@ Se o pacote te ajudou, **deixa uma estrela no repositório**. É o sinal que me 
 
 ## Apoia o projeto
 
-Se esse social media te economizou horas e você quiser retribuir, aceito doação via Pix:
+Se esse social media te ajudou e você quiser retribuir, aceito doação via Pix:
 
 `a56a12ba-bb1f-4870-a4d4-9998aef902bf`
 
