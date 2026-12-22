@@ -1,0 +1,15 @@
+Social Media Wizard
+Copyright (c) 2026 Felipe Britto / Sistema Britto
+Licenciado sob a licença MIT. Ver o arquivo LICENSE.
+
+Créditos de ferramentas citadas pelas skills (nenhum código delas é
+vendorizado neste repositório):
+
+- Open Design (nexu-io), Apache License 2.0.
+  https://github.com/nexu-io/open-design
+  Este pacote não é um produto oficial da Open Design.
+
+- open-slide, MIT, Copyright (c) Yiwei Ho.
+  https://github.com/open-slide/open-slide
+  Renderer opcional citado pela slides-wizard; preserve o aviso MIT
+  ao usar o open-slide.
