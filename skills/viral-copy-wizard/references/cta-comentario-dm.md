@@ -146,7 +146,16 @@ Regras:
 
 Não escreva follow como condição. A entrega vem primeiro e o convite a seguir vem depois, em tom de favor: "Se quiser acompanhar os próximos, é só seguir por aqui."
 
-Se o dono da conta decidir ligar a trava de seguir na ferramenta, a decisão é dele. Avise que ela contraria esta regra de tom, mantenha o link da bio como caminho livre e escreva o aviso com gentileza, sem ameaça nem "só quem segue recebe". Exemplo: "Oi! Por aqui o envio no direct é para quem acompanha o perfil. Se quiser, segue e me avisa que eu te mando. Se preferir, o link da bio tá liberado." Se a ferramenta não confere se a pessoa segue, não escreva como se conferisse ("vi que você ainda não me segue").
+Se o dono da conta decidir ligar a trava de seguir na ferramenta, a decisão é dele. Escreva o pedido como pergunta, não como cobrança: diga o que é, pergunte se a pessoa já segue e mostre os dois caminhos.
+
+- **Material grátis:** "Esse material é grátis pra quem acompanha o perfil 🙌 Você já é seguidor? Se sim, é só tocar no botão. Se ainda não, segue aqui: {LINK_DO_PERFIL} e depois toca no botão 👇"
+- **Link de página de venda (nunca diga "grátis"):** "Essa página {DO QUE É} eu mando por aqui pra quem acompanha o perfil 🙌 Você já é seguidor? Se sim, é só tocar no botão. Se ainda não, segue aqui: {LINK_DO_PERFIL} e depois toca no botão 👇"
+- **Se a bio leva mesmo ao material,** acrescente: "Se preferir, também tá no link da bio." Se não leva, nem o direct nem a legenda citam a bio.
+- **Botão:** "Já estou seguindo" (até 20 caracteres).
+
+Só escreva "grátis" quando a pessoa recebe o material sem pagar nada. Se a ferramenta não confere se a pessoa segue, não escreva como se conferisse ("vi que você ainda não me segue").
+
+**Avise o dono do risco.** A trava é engajamento condicionado: a regra de spam da Meta inclui exigir engajamento, como follow, antes de a pessoa ver o conteúdo prometido, e pedir follow para liberar conteúdo exclusivo ([fonte](https://transparency.meta.com/policies/community-standards/spam/)). Muita gente usa, mas isso não é autorização: a conta pode perder alcance ou ter envio limitado. Texto gentil não muda a regra, e deixar o mesmo material aberto na bio reduz o risco sem eliminar. Em anúncio pago, não use a trava: o caminho é o botão da peça. Pedir follow só no pré-frame de aquecimento, a exceção já declarada acima.
 
 ### Segunda mensagem, opcional
 
