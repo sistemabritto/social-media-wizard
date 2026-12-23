@@ -52,7 +52,7 @@ Nada é montado antes de o gate passar. Confira item por item e registre a confe
 
 ## Ficha de criativo
 
-O texto vem da `/viral-copy-wizard` em modo anúncio (os blocos G, M e C para Reels de teste, na referência de anúncio por etapa dela). Se a pessoa ainda não tem os blocos, peça-os a essa skill antes. Você completa cada bloco com código (G01 a G12, M1 a M3, C1 e C2), mecanismo, duração, fala, texto na tela, visual e nota, e acrescenta as variações de headline escrita (H1, H2...), a legenda, o comentário fixado e os textos da automação de comentário para mensagem (palavra-gatilho, mensagem de entrega e respostas públicas).
+O texto vem da `/viral-copy-wizard` em modo anúncio (os blocos G, M e C para Reels de teste, na referência de anúncio por etapa dela). Se a pessoa ainda não tem os blocos, peça-os a essa skill antes. Você completa cada bloco com código (G01 a G12, M1 a M3, C1 e C2), mecanismo, duração, fala, texto na tela, visual e nota, e acrescenta as variações de headline escrita (H1, H2...), a legenda, o comentário fixado e os textos da automação de comentário para mensagem (palavra-gatilho, mensagem de entrega e respostas públicas). O CTA é sempre convite em tom de favor, com o link da bio junto da palavra ("Se quiser, tá no link da bio. Ou comenta {PALAVRA} que eu te mando"), nunca troca de comentário ou follow por conteúdo.
 
 Entregue a ficha como documento legível no celular: tabela ou arquivo simples, um bloco por seção, com código, fala e texto na tela em destaque. A pessoa grava olhando a ficha. Quando os takes chegarem, atualize a mesma ficha marcando cada bloco como recebido, e mostre o que ainda falta gravar.
 

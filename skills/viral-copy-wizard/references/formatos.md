@@ -11,12 +11,12 @@ De 30 a 60 s, com 75 a 150 palavras faladas (cerca de 2,5 por segundo).
 | 0 a 3 s | Gancho falado e visual | Frase do banco ou da headline, texto grande na tela, palavra de ênfase em destaque |
 | 3 a 10 s | Setup | Contexto, problema, revelação |
 | 10 a 35 s | Corpo | Beats da estrutura escolhida, um conector a cada 30 s mais ou menos, mostrar na tela o que está sendo dito |
-| 35 a 45 s | Conclusão e CTA | Uma frase de fechamento e o CTA único, com palavra-gatilho e recompensa |
+| 35 a 45 s | Conclusão e CTA | Uma frase de fechamento e o convite único, em tom de favor: recompensa, link da bio ou palavra-gatilho |
 
 - O vídeo funciona sem som (texto na tela) e sem imagem (fala).
 - Frases curtas. Se não cabe em um fôlego, divida.
 - A duração segue a demonstração. Não prometa que tudo cabe em 30 s.
-- Entregue junto: legenda (formato 3) e texto do comentário fixado, que repete a palavra-gatilho e a recompensa.
+- Entregue junto: legenda (formato 3) e texto do comentário fixado, que repete a recompensa, o link da bio e a palavra-gatilho.
 - Tabela de entrega sugerida: tempo, bloco, fala, tela.
 
 ## 2. Carrossel, slide a slide
@@ -30,19 +30,19 @@ De 6 a 10 slides, um beat por slide.
 | 3 | Revelação ou erro | A virada |
 | 4 a N-2 | Corpo, uma ideia por slide | 15 a 25 palavras por slide, na ordem da estrutura |
 | N-1 | Resumo ou prova real | Sem prova real, vira síntese |
-| N | CTA | Palavra-gatilho em destaque e a recompensa |
+| N | CTA | A recompensa e os dois caminhos: link da bio ou palavra-gatilho |
 
 - O último slide retoma a promessa do primeiro e fecha o loop.
 - Conector no início do slide quando ajudar a puxar o próximo.
 - Para quem salva e compartilha, o penúltimo slide funciona bem como resumo em lista curta.
-- A legenda reforça o CTA com a mesma palavra-gatilho.
+- A legenda repete o convite no mesmo tom, com o link da bio e a mesma palavra-gatilho.
 - Entregue: texto de cada slide, indicação visual em uma linha por slide e a legenda.
 
 ## 3. Legenda
 
 1. Gancho em uma linha, a que aparece antes do "mais".
 2. Duas ou três linhas de benefício ou do miolo da estrutura. Linhas curtas, com respiro entre blocos.
-3. CTA: palavra-gatilho e recompensa, ou o link da bio quando fizer sentido.
+3. CTA em tom de favor, com os dois caminhos: "Se quiser {RECOMPENSA}, tá no link da bio. Ou comenta {PALAVRA} que eu te mando."
 4. De 3 a 5 hashtags relevantes, sem promessa que a peça não sustenta.
 
 - Legenda de Reels e de carrossel reforça o CTA do vídeo ou do último slide, sem contradizer.
