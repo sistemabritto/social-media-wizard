@@ -163,7 +163,7 @@ Gancho de 3 s, setup (contexto, revelação, explicação), corpo passo a passo,
 
 ## O último beat decide
 
-Toda estrutura termina em Ação, Convite, Urgência ou Fechamento. O nome muda, a função é a mesma: é o beat que define se a pessoa faz algo depois ou passa para a próxima peça. O CTA nasce do que acabou de ser mostrado e pede uma coisa pequena e específica. "Segue a página" serve para qualquer peça e por isso não move ninguém. Estruturas curtas pedem convite curto. As mecânicas estão em `cta-comentario-dm.md`.
+Toda estrutura termina em Ação, Convite, Urgência ou Fechamento. O nome muda, a função é a mesma: é o beat que define se a pessoa faz algo depois ou passa para a próxima peça. O CTA nasce do que acabou de ser mostrado e oferece uma coisa específica, em tom de favor. "Segue a página" serve para qualquer peça e por isso não move ninguém. Estruturas curtas pedem convite curto. As mecânicas estão em `cta-comentario-dm.md`.
 
 ## A mesma Big Idea em duas estruturas
 
@@ -177,7 +177,7 @@ CRESA:
 | Reconhecimento | "Você atende, negocia, fecha, e no fim do mês sobra pouco." |
 | Erro | "Esse app devora suas margens sem você ver por onde." |
 | Solução | "O app é só o lugar da conversa. O vazamento está em vender sem processo por trás." |
-| Ação | "Comenta {PALAVRA} que eu te mostro onde está o vazamento." |
+| Ação | "Se quiser ver onde está o vazamento, deixei o diagnóstico na bio. Ou comenta {PALAVRA} aqui que eu te mando." |
 
 DDC:
 
@@ -185,7 +185,7 @@ DDC:
 |---|---|
 | Dicotomia | "Quem vende no improviso deixa o app comer a margem a cada desconto dado na pressa." |
 | Dualidade | "Quem chega com processo e tabela decide o preço antes de a conversa começar." |
-| Curiosidade | "Comenta {PALAVRA} que eu te mostro a diferença entre os dois." |
+| Curiosidade | "Se quiser ver a diferença entre os dois, a comparação tá no link da bio. Ou comenta {PALAVRA} que eu te mando." |
 
 ## Anotação
 

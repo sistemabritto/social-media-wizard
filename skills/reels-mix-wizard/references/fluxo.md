@@ -7,7 +7,7 @@
 | Blocos de texto (ganchos, miolos, CTAs) | Sim | Peça à `/viral-copy-wizard` em modo anúncio. Não escreva copy por conta própria aqui. |
 | Etapa do funil e destino do CTA | Sim | A `/viral-copy-wizard` pergunta. O destino é a página, não o WhatsApp. |
 | Opções do dono: preço e data no vídeo | Sim | Pergunte e registre na ficha. |
-| Palavra-gatilho de cada CTA | Sim | Vem do CTA. Duas palavras, uma por CTA, permitem ler qual convite pesou. |
+| Palavra-gatilho de cada CTA | Sim | Vem do CTA, que oferece também o link da bio, em tom de favor. Duas palavras, uma por CTA, permitem ler qual convite pesou. |
 | Conta do Instagram e fuso | Para agendar | Pergunte ao dono e registre na grade. |
 | Quantos Reels | Sim | Proponha: veja `references/combinatoria.md`. Avise do limite observado de 10 Reels de teste por conta (o 11º voltou erro em 12/11/2026; janela exata não confirmada). |
 
@@ -39,7 +39,7 @@ Se a edição de vídeo não estiver disponível, entregue o plano de montagem p
 
 ## 7. Agendamento ou entrega pronta
 
-Com o conector de Instagram do Muse conectado e o ok escrito do dono, agende com uma grade que traz o código de cada Reel, o arquivo do vídeo e o da capa, a legenda com a palavra-gatilho do CTA daquele Reel, o comentário fixado e o horário:
+Com o conector de Instagram do Muse conectado e o ok escrito do dono, agende com uma grade que traz o código de cada Reel, o arquivo do vídeo e o da capa, a legenda com o link da bio e a palavra-gatilho do CTA daquele Reel, o comentário fixado e o horário:
 
 - **Capa:** envie a capa junto com o vídeo, no campo de capa do conector.
 - **Reel de teste do Instagram:** quando a conta aceitar, um vídeo só por post.

@@ -32,7 +32,7 @@ Quando o pedido for "novos ângulos", "o que testar", "por que o anúncio atrai 
 - Carrossel, slide a slide, e a legenda que o acompanha.
 - Legenda avulsa, sequência de story, mensagem para grupo ou lista de transmissão de WhatsApp.
 - Headline e gancho para qualquer um desses formatos.
-- CTA de comentário-gatilho com entrega por DM, do roteiro falado à mensagem automática.
+- CTA em tom de favor (link da bio ou comentário-gatilho com entrega por DM), do roteiro falado à mensagem automática.
 - Transformar uma peça em outra (Reels em carrossel, carrossel em legenda).
 - Revisar uma peça pronta.
 - Roteiro de anúncio por etapa do funil, série de pré-remarketing, blocos para Reels de teste, teste A/B e VSL curto (modo anúncio).
@@ -60,7 +60,7 @@ Fica fora: subir ou configurar a automação, publicar, subir campanha, definir 
 4. Gancho. Escolha o mecanismo e adapte em `references/ganchos.md`. Dê 2 opções de mecanismos diferentes quando a pessoa pedir ou houver dúvida.
 5. Estrutura. Uma só por peça, pela tabela de `references/estruturas-de-roteiro.md`.
 6. Conectores. Use os de `references/conectores.md` nas transições, sem repetir o mesmo na peça.
-7. CTA. Um comando, ligado ao último beat, com recompensa exata. Se for comentário-gatilho com DM, escreva a fala, a resposta pública e a DM com `references/cta-comentario-dm.md`. Configurar e testar a automação é com a skill da ferramenta (OpenReply ou outra), não com esta. Revise com U.U.U.U.
+7. CTA. Um convite só, ligado ao último beat, com recompensa exata e em tom de favor, nunca de troca: "Se quiser, {RECOMPENSA} tá no link da bio. Ou comenta {PALAVRA} aqui que eu já te mando." O link da bio vem sempre junto, e comentar ou seguir nunca é condição para receber. Em anúncio pago o caminho é o botão da peça, que leva à página. Com a trava de seguir ligada na ferramenta, o follow passa a ser condição, e o texto não promete o contrário. Se for comentário-gatilho com DM, escreva a fala, a resposta pública e a DM com `references/cta-comentario-dm.md`. Configurar e testar a automação é com a skill da ferramenta (OpenReply ou outra), não com esta. Revise com U.U.U.U.
 8. Formato. Monte a peça com `references/formatos.md`.
 9. Revisão final. Regras de marca acima, número inventado, acentuação, tamanho do formato, travessão. Marque como hipótese tudo que não tem prova.
 
@@ -87,7 +87,7 @@ Headline: ... (palavra de ênfase)
 Gancho: ... (mecanismo)
 Estrutura: SIGLA, por quê
 Peça: no formato pedido
-CTA: ... (com palavra-gatilho, resposta pública e DM quando houver)
+CTA: ... (em tom de favor, com link da bio e, quando houver, palavra-gatilho, resposta pública e DM)
 Pendências e hipóteses: ...
 ```
 
@@ -97,7 +97,8 @@ Em pedido simples, como uma mensagem de WhatsApp, entregue a peça pronta e, em 
 
 - A headline final responde não à pergunta 1 e sim às perguntas 2 e 3.
 - Há uma estrutura só, nomeada (no pré-frame, o roteiro de 12 beats), e o CTA fecha o último beat.
-- O CTA tem um comando, uma recompensa exata e, no comentário-gatilho, palavra única, resposta pública e DM escritas.
+- O CTA tem um convite só, uma recompensa exata e, no comentário-gatilho, palavra única, resposta pública e DM escritas.
+- O convite soa como favor: oferece o link da bio junto do comentário e não condiciona a entrega a comentar, seguir, curtir ou compartilhar, salvo na trava de seguir ligada por escolha do dono.
 - Nenhum número, prazo ou preço fora do que a pessoa informou.
 - O que depende de regra da Meta está marcado com a data 24/11/2026 e com a ordem de conferir na documentação oficial.
 - Em anúncio: a etapa está declarada e o ângulo é o dela, o CTA leva ao cadastro (exceto pré-frame de aquecimento) e nenhum texto de anúncio traz WhatsApp como destino.

@@ -49,12 +49,12 @@ O que tem dentro, contado do pacote:
 - **Ângulos por consciência:** mapa de brainstorming em 4 colunas, 14 formatos de ideia pra público frio e argumentos de remarketing, com filtro de público e estado emocional.
 - **Anúncio por etapa do funil:** dor específica pro frio, série de confiança no meio, urgência sobre fato real no remarketing, com teste A/B e VSL curto.
 - **Tipos de anúncio em vídeo:** pré-frame, lista de erros, jeito certo e errado, referência emprestada, confirmar a suspeita, "o que fazer se..." e demonstração.
-- **CTA de comentário com entrega no direct:** palavra-gatilho, roteiro falado e escrito, resposta pública, mensagem de entrega e leitura do resultado.
+- **CTA em tom de favor, com link na bio ou entrega no direct:** palavra-gatilho, roteiro falado e escrito, resposta pública, mensagem de entrega e leitura do resultado.
 - **Formatos:** como a mesma ideia vira Reels, carrossel, legenda, story e mensagem de WhatsApp sem recomeçar do zero.
 
 Exemplo de comando:
 
-> Monta um carrossel sobre [teu tema] pra quem tem empresa e nunca vendeu pelo Instagram. Headline pelo protocolo, uma estrutura só, CTA pra comentar uma palavra e receber no direct.
+> Monta um carrossel sobre [teu tema] pra quem tem empresa e nunca vendeu pelo Instagram. Headline pelo protocolo, uma estrutura só, CTA em tom de favor: link na bio ou comentar uma palavra.
 
 O que você recebe: headline testada, gancho pelo mecanismo certo, peça inteira na estrutura escolhida e CTA com recompensa exata. Sem promessa de resultado garantido, sem escassez falsa, sem número inventado.
 
@@ -152,7 +152,7 @@ Esse pacote é um cargo de um time de sete agentes que trabalham juntos na empre
 
 Cada cargo cuida de uma parte: o social media pauta e posta, o copywriter escreve, o editor monta os vídeos, o web designer cuida da página, o gestor de tráfego roda os anúncios e o Mr Tracker mede de onde veio cada resultado. Juntos, eles formam a agência de bolso completa.
 
-Quer conhecer os sete? Comenta **007** em qualquer post do [@sistemabritto](https://instagram.com/sistemabritto) no Instagram e eu te mando o acesso no direct.
+Se quiser conhecer os sete, o link tá na bio do [@sistemabritto](https://instagram.com/sistemabritto) no Instagram. Ou comenta **007** em qualquer post de lá que eu te mando no direct.
 
 ---
 
