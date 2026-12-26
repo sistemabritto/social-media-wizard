@@ -20,23 +20,34 @@ O Manual de Identidade é o conjunto de **três fichas (character sheets)** que 
 - **A matéria-prima é UMA AMOSTRA:** 1 vídeo de ~45 segundos bem gravado, falando pra câmera (fundo neutro, áudio limpo, bem iluminado; de perto, de longe, de frente, de lado). Dele saem o rosto de referência e a voz clonada (a voz mora na ElevenLabs da pessoa; aqui gera-se sósia em clipes curtos).
 - Conferência antes de mostrar: rosto item a item contra a referência, logo contra o ativo real, ortografia e legibilidade. Peça não conferida não é "pronta".
 
-## Referência canônica — as pranchas ORIGINAIS (travado por Felipe, 26 dez 2026)
+## Referência canônica — ROSTO é uma coisa, PERSONAGEM é outra (CORRIGIDO por Felipe, 26 dez 2026 ~15h14)
 
-A referência de rosto/identidade aprovada do Sistema Britto são as **três pranchas originais** abaixo. São as ÚNICAS fontes certas: toda produção visual usa essas pranchas como IMAGEM DE ENTRADA.
+> ⚠️ **Correção que desfaz o travamento anterior:** a prancha `Mr-Token-01-Continuidade.png` tem **OUTRO rosto** (mais redondo, barba curta) — **NÃO é o Felipe e NÃO serve de referência de rosto dele**. Ao ver os dois rostos lado a lado, Felipe decidiu: **"O rosto A, da Ficha 1, sou eu."** A divisão certa é:
 
-- **Personagem (continuidade):** `/home/hatch/workspace/user/media_library/image/Mr-Token-01-Continuidade.png`
+### Referência de ROSTO do Felipe = as fichas de `manual-identidade/`
+
+Toda geração que precise do **rosto do Felipe** usa como IMAGEM DE ENTRADA as fichas da pasta `~/workspace/instagram/carrossel-mrtoken-social/manual-identidade/` — em especial:
+
+- **`ficha-1-ceo-marca.png`** — a fonte certa do rosto: barba cheia e mais longa, sobrancelha reta e grossa, rosto mais quadrado. É esse o Felipe.
+- `ficha-2-guarda-roupa-cenarios.png` e `ficha-3-alter-ego-universo.png` — mesmas fichas, mesmo rosto, para ângulos/poses complementares.
+
+Cópia da ficha 1 fica nesta skill, em `references/exemplo-sistema-britto/ficha-1-ceo-marca.png`, como referência de rosto do exemplo.
+
+### Pranchas Mr-Token = PERSONAGEM, UNIVERSO e MARCA (nunca rosto)
+
+As três pranchas originais continuam valendo — para o que elas são:
+
+- **Personagem (traje/alter ego Mr. Token):** `/home/hatch/workspace/user/media_library/image/Mr-Token-01-Continuidade.png` — vale para traje, skins e continuidade do personagem. **NÃO é referência de rosto do Felipe** (o rosto dessa prancha é de outra pessoa).
 - **Universo:** `/home/hatch/workspace/user/media_library/image/Mr-Token-02-Universo.png`
 - **Marca (branding kit):** `/home/hatch/workspace/user/media_library/image/Mr-Token-03-Branding.png` (o mesmo arquivo vive também em `~/workspace/instagram/carrossel-mrtoken-social/ficha-3-marca.png` — checksum idêntico)
 
-Cópias fiéis (checksum igual aos originais) ficam nesta skill, em `references/exemplo-sistema-britto/`, com os nomes originais (`Mr-Token-01-Continuidade.png`, `Mr-Token-02-Universo.png`, `Mr-Token-03-Branding.png`).
+Cópias fiéis (checksum igual aos originais) ficam nesta skill, em `references/exemplo-sistema-britto/`, com os nomes originais.
 
-> ⚠️ **AVISO — NÃO usar como referência:** os PNGs/PDFs regerados na pasta `manual-identidade/` do projeto (`~/workspace/instagram/carrossel-mrtoken-social/manual-identidade/ficha-1-ceo-marca`, `ficha-2-guarda-roupa-cenarios`, `ficha-3-alter-ego-universo`, versões de 26 dez 14h29) **NÃO são a referência — o rosto sai errado neles**. São rascunhos de reorganização, não fonte de identidade. Na dúvida entre um arquivo regerado e as pranchas originais, valem as originais.
+**Regra prática:** rosto do Felipe → fichas de `manual-identidade/` (ficha 1 à frente). Personagem/universo/marca → pranchas. Misturar as duas fontes foi o erro de 26 dez: geração que usou a prancha 01 como rosto saiu com outra pessoa.
 
-### Correspondência com a estrutura final das fichas
+### Nota de produção — vídeo com o rosto dele (lição de 26 dez 2026)
 
-- **Ficha 1 — CEO + Marca** ← base da marca na **prancha 03** (branding kit) + referência real do CEO (`~/workspace/instagram/identidade-felipe/referencia-atual/` e a foto real em alta).
-- **Ficha 2 — Guarda-roupa e Cenários Reais** ← uniformes da prancha 03 + cenários reais da prancha 02 (só os reais; os ficcionais ficam na Ficha 3).
-- **Ficha 3 — Alter Ego e Universo** ← **prancha 01** (o personagem Mr. Token completo) + **prancha 02** (o universo ficcional dele).
+O **gerador de vídeo do Muse não segura a identidade do Felipe a partir de imagem** — 4 gerações de avatar foram reprovadas por ele hoje por rosto distinto, inclusive com a fonte certa. Não insistir nessa rota. As rotas reais para vídeo com o rosto dele são: **take real dele** (~45s falando pra câmera, o método da amostra deste manual) ou **OmniHuman/ElevenLabs**.
 
 ## Exemplo trabalhado — Sistema Britto
 
