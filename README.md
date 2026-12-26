@@ -60,17 +60,19 @@ O que você recebe: headline testada, gancho pelo mecanismo certo, peça inteira
 
 ### 2. identidade-wizard: tua cara, tua voz, teu jeito de falar
 
-A skill que faltava em todo pacote de social media. Copy boa com voz errada soa como robô, e vídeo com rosto genérico não gera confiança. Ela trabalha em duas frentes:
+A skill que faltava em todo pacote de social media. Copy boa com voz errada soa como robô, e vídeo com rosto genérico não gera confiança. Ela trabalha em três frentes:
 
 **Frente um, mapa de voz.** O Muse lê tuas legendas, transcreve teus vídeos e observa como você responde direct e comentário. Daí monta o mapa: aberturas que você usa, palavras tuas, ritmo das frases, pontuação real, como você trata as pessoas e o que você nunca diria. Toda copy depois disso sai falando como você, não como robô. Se hoje teu Muse escreve com ponto final seco e texto de funil, é aqui que isso acaba.
 
 **Frente dois, kit de captura pra clone.** Se você quer aparecer em vídeo sem gravar toda vez, a skill te pede o material certo, na ordem certa: cinco a seis fotos do peito pra cima em ângulos variados com luz de frente, um vídeo vertical de 1 a 2 minutos sem corte começando e terminando parado, e um áudio limpo de 1 a 2 minutos pra voz. Com consentimento registrado e limite honesto: clone permanente com voz clonada é serviço externo, a skill te guia na captura e não promete o que a ferramenta não entrega.
 
+**Frente três, Manual de Identidade.** Da amostra que você gravou saem três fichas de referência que fixam tua identidade visual de uma vez: a Ficha 1, CEO + Marca (teu rosto e teu brand kit, com a logo sempre do arquivo real), a Ficha 2, Guarda-roupa e Cenários Reais (teus uniformes e os lugares onde você aparece), e a Ficha 3, Alter Ego e Universo (seu personagem, se você tiver um). Toda foto e todo vídeo gerados depois citam essas fichas, e é isso que faz a IA parar de trocar teu rosto a cada geração. O método completo, com as regras de consistência e o passo a passo, mora nesta skill — ela é a fonte dele.
+
 Exemplo de comando:
 
 > Monta meu mapa de voz a partir das minhas últimas legendas e dos meus vídeos, e me passa o kit de captura pra eu gravar meu clone essa semana.
 
-O que você recebe: mapa de voz documentado que alimenta todas as outras skills, e checklist de captura pronto pra executar em uma sessão só.
+O que você recebe: mapa de voz documentado que alimenta todas as outras skills, checklist de captura pronto pra executar em uma sessão só, e o caminho do Manual de Identidade pra fixar tua cara, tua marca e teus cenários em três fichas.
 
 ### 3. slides-wizard: carrossel slide a slide
 
